@@ -1,0 +1,1 @@
+Ausschnitte aus den Statistikgesetzen von EU, BUnd Ländern und Kommunen
